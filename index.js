@@ -6,7 +6,7 @@ app.use(express.json())
 
 
 // routes
-app.post('/login', (req,res)=>{
+app.post('/', (req,res)=>{
     res.send({message: 'Hello World'})
 })
 
