@@ -6,7 +6,7 @@ app.use(express.json())
 
 
 // routes
-app.post('/', (req,res)=>{
+app.get('/', (req,res)=>{
     res.send({message: 'Hello World'})
 })
 
